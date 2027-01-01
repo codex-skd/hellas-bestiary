@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "hellas_bestiary:item/deadly_fang"
+  }
+}

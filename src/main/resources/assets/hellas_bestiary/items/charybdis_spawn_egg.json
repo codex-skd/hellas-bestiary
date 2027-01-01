@@ -1,0 +1,16 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "hellas_bestiary:item/charybdis_spawn_egg",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -4942995
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -13294565
+      }
+    ]
+  }
+}

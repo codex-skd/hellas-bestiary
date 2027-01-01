@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "hellas_bestiary:marble",
+  "result": {
+    "id": "hellas_bestiary:marble_slab",
+    "count": 2
+  }
+}

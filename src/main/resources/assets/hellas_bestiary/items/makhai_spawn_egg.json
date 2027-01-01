@@ -1,0 +1,16 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "hellas_bestiary:item/makhai_spawn_egg",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -9749202
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -3496086
+      }
+    ]
+  }
+}

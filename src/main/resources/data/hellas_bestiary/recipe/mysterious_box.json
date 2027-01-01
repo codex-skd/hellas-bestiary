@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###",
+    "GOG",
+    "###"
+  ],
+  "key": {
+    "#": "#minecraft:wooden_slabs",
+    "O": "minecraft:ender_pearl",
+    "G": "minecraft:gunpowder"
+  },
+  "result": {
+    "id": "hellas_bestiary:mysterious_box"
+  }
+}

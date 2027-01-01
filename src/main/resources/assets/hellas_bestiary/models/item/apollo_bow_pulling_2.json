@@ -1,0 +1,6 @@
+{
+    "parent": "hellas_bestiary:item/apollo_bow",
+    "textures": {
+        "layer0": "hellas_bestiary:item/apollo_bow_pulling_2"
+    }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "#hellas_bestiary:has_spawn/forest_creature",
+  "spawners": {
+    "type": "hellas_bestiary:dryad",
+    "weight": 24,
+    "minCount": 2,
+    "maxCount": 4
+  }
+}

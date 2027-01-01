@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "hellas_bestiary:polished_marble",
+  "result": {
+    "id": "hellas_bestiary:marble_pillar",
+    "count": 1
+  }
+}

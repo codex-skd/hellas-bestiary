@@ -1,0 +1,9 @@
+{
+  "disabled": false,
+  "description": "quest.hellas_bestiary.summon_talos",
+  "components": [
+    "quest.hellas_bestiary.summon_talos.line1",
+    "quest.hellas_bestiary.summon_talos.line2",
+    "quest.hellas_bestiary.summon_talos.line3"
+  ]
+}

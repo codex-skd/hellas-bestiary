@@ -1,0 +1,14 @@
+{
+  "variants": {
+	"": [
+	  {
+	    "model": "hellas_bestiary:block/olive_planks",
+	    "weight": 1
+	  },
+	  {
+	    "model": "hellas_bestiary:block/olive_planks2",
+	    "weight": 3
+	  }
+	]
+  }
+}

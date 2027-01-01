@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column_horizontal",
+  "textures": {
+    "end": "hellas_bestiary:block/ichor_infused_gearbox_top",
+    "side": "hellas_bestiary:block/ichor_infused_gearbox_side"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "hellas_bestiary:olive_oil",
+    "minecraft:gunpowder",
+    "hellas_bestiary:avernal_hair",
+    "#hellas_bestiary:terracotta_vases"
+  ],
+  "result": {
+    "id": "hellas_bestiary:greek_fire"
+  }
+}

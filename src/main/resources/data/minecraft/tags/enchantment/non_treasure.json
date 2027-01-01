@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "hellas_bestiary:bane_of_serpents",
+    "hellas_bestiary:hunting",
+    "hellas_bestiary:mirroring",
+    "hellas_bestiary:overstep",
+    "hellas_bestiary:poisoning",
+    "hellas_bestiary:silkstep",
+    "hellas_bestiary:smashing"
+  ]
+}

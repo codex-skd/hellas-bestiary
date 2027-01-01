@@ -1,0 +1,22 @@
+Hellas Bestiary
+===============
+
+Hellas Bestiary is a port of Greek Fantasy (Minecraft 1.19.2, Forge) by skyjay1 (Skyler James)
+to Minecraft 26.1.2 (NeoForge).
+The code and assets have been modified (renamed, ported to the 26.1.2 APIs).
+Licensed under the GNU General Public License v3.0 or later (see LICENSE). Any distributed
+build of this port must stay under the same licence and make its corresponding source available.
+
+Lineage
+-------
+- Greek Fantasy by skyjay1, GPLv3.
+  Original project: https://github.com/skyjay1/GreekFantasy (CurseForge project 413724).
+  This port started from the `master-1.19` branch, version 19.2.6 (see docs/UPSTREAM.md).
+
+Hellas Bestiary is unofficial and is not affiliated with or endorsed by the author above.
+
+Third-party code
+----------------
+The radial menu used by the instrument screen (client/screen/radial/) uses source code
+originally created by gigaherz. That portion of the mod is licensed under the BSD license.
+This notice may not be removed from any distribution of Hellas Bestiary.

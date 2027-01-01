@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/leaves",
+  "render_type": "cutout_mipped",
+  "textures": {
+    "all": "hellas_bestiary:block/golden_leaves"
+  }
+}

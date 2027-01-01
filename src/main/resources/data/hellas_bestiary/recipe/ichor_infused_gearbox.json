@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#A#",
+    "A.A",
+    "#A#"
+  ],
+  "key": {
+    "#": "#c:ingots/copper",
+    "A": "hellas_bestiary:ichor_infused_gear",
+    ".": "hellas_bestiary:heart_of_talos"
+  },
+  "result": {
+    "count": 1,
+    "id": "hellas_bestiary:ichor_infused_gearbox"
+  }
+}

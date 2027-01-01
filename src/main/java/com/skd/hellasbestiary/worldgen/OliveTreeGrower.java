@@ -1,0 +1,24 @@
+package com.skd.hellasbestiary.worldgen;
+
+import com.skd.hellasbestiary.HellasBestiary;
+import net.minecraft.core.registries.Registries;
+import net.minecraft.resources.ResourceKey;
+import net.minecraft.resources.Identifier;
+import net.minecraft.world.level.block.grower.TreeGrower;
+import net.minecraft.world.level.levelgen.feature.ConfiguredFeature;
+
+import java.util.Optional;
+
+public final class OliveTreeGrower {
+    public static final ResourceKey<ConfiguredFeature<?, ?>> OLIVE_TREE = ResourceKey.create(
+            Registries.CONFIGURED_FEATURE, Identifier.fromNamespaceAndPath(HellasBestiary.MOD_ID, "olive_tree"));
+    public static final TreeGrower GROWER = new TreeGrower(
+            "olive",
+            Optional.empty(),
+            Optional.of(OLIVE_TREE),
+            Optional.empty()
+    );
+
+    private OliveTreeGrower() {
+    }
+}

@@ -1,0 +1,8 @@
+{
+  "disabled": false,
+  "description": "quest.hellas_bestiary.trade_with_centaur",
+  "components": [
+    "quest.hellas_bestiary.trade_with_centaur.line1",
+    "quest.hellas_bestiary.trade_with_centaur.line2"
+  ]
+}

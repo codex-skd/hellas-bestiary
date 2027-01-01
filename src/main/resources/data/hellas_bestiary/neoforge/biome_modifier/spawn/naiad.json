@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "#c:is_aquatic",
+  "spawners": {
+    "type": "hellas_bestiary:naiad",
+    "weight": 14,
+    "minCount": 2,
+    "maxCount": 5
+  }
+}

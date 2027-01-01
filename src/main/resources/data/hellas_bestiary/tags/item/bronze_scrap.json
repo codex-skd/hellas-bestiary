@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "hellas_bestiary:bronze_bowl",
+    "hellas_bestiary:bronze_coins",
+    "hellas_bestiary:bronze_cuirass",
+    "hellas_bestiary:bronze_figurine",
+    "hellas_bestiary:bronze_goblet",
+    "hellas_bestiary:bronze_helmet",
+    "hellas_bestiary:bronze_shield",
+    "hellas_bestiary:bronze_vase"
+  ]
+}

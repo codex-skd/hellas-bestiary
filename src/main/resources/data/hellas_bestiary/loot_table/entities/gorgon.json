@@ -1,0 +1,48 @@
+{
+  "type": "minecraft:entity",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "hellas_bestiary:snakeskin",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": { "min": 0.0, "max": 4.0, "type": "minecraft:uniform" }
+            }
+          ]
+        }
+      ],
+      "functions": [
+        {
+          "function": "minecraft:enchanted_count_increase",
+          "enchantment": "minecraft:looting",
+          "count": { "min": 0.0, "max": 1.0 }
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "hellas_bestiary:gorgon_blood",
+          "conditions": [
+            {
+              "condition": "minecraft:random_chance_with_enchanted_bonus",
+              "enchantment": "minecraft:looting",
+              "unenchanted_chance": 0.125,
+              "enchanted_chance": {
+                "type": "minecraft:linear",
+                "base": 0.175,
+                "per_level_above_first": 0.05
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

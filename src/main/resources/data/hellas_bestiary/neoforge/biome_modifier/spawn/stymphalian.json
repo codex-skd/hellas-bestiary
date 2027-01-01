@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "#c:is_swamp",
+  "spawners": {
+    "type": "hellas_bestiary:stymphalian",
+    "weight": 30,
+    "minCount": 3,
+    "maxCount": 8
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "wooden_trapdoor",
+  "pattern": [
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": "hellas_bestiary:olive_planks"
+  },
+  "result": {
+    "count": 2,
+    "id": "hellas_bestiary:olive_trapdoor"
+  },
+  "category": "redstone"
+}

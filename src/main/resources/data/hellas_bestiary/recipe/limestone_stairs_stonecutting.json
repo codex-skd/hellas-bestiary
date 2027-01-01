@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "hellas_bestiary:limestone",
+  "result": {
+    "id": "hellas_bestiary:limestone_stairs",
+    "count": 1
+  }
+}

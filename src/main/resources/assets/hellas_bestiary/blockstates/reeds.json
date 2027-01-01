@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=lower": {
+      "model": "hellas_bestiary:block/reeds_bottom"
+    },
+    "half=upper": {
+      "model": "hellas_bestiary:block/reeds_top"
+    }
+  }
+}

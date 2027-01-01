@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#O#",
+    " # "
+  ],
+  "key": {
+    "#": "minecraft:terracotta",
+    "O": "minecraft:brown_dye"
+  },
+  "result": {
+    "count": 3,
+    "id": "hellas_bestiary:brown_terracotta_vase"
+  }
+}

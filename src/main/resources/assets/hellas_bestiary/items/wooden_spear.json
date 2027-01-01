@@ -1,0 +1,39 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:display_context",
+    "cases": [
+      {
+        "when": [
+          "gui",
+          "ground",
+          "on_shelf"
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "hellas_bestiary:item/wooden_spear_gui"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:condition",
+      "property": "minecraft:using_item",
+      "on_false": {
+        "type": "minecraft:special",
+        "base": "hellas_bestiary:item/wooden_spear",
+        "model": {
+          "type": "hellas_bestiary:spear",
+          "texture": "hellas_bestiary:textures/entity/spear/wooden_spear.png"
+        }
+      },
+      "on_true": {
+        "type": "minecraft:special",
+        "base": "hellas_bestiary:item/wooden_spear_throwing",
+        "model": {
+          "type": "hellas_bestiary:spear",
+          "texture": "hellas_bestiary:textures/entity/spear/wooden_spear.png"
+        }
+      }
+    }
+  }
+}

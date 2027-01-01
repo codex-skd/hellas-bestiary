@@ -1,0 +1,16 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "hellas_bestiary:item/gigante_spawn_egg",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -6517644
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -11911634
+      }
+    ]
+  }
+}

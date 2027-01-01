@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+	  "side": "hellas_bestiary:block/polished_marble",
+	  "bottom": "hellas_bestiary:block/polished_marble",
+      "top": "hellas_bestiary:block/polished_marble",
+      "particle": "hellas_bestiary:block/polished_marble"
+    }
+}
