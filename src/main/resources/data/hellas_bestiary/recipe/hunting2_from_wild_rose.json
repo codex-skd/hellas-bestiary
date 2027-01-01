@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "hellas_bestiary:wild_rose",
+    "hellas_bestiary:wild_rose",
+    "minecraft:book"
+  ],
+  "result": {
+    "id": "minecraft:enchanted_book",
+    "components": {
+      "minecraft:stored_enchantments": {
+        "hellas_bestiary:hunting": 2
+      }
+    }
+  }
+}

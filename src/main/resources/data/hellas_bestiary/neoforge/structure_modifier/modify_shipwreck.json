@@ -1,0 +1,11 @@
+﻿{
+  "type": "hellas_bestiary:add_spawn",
+  "category": "monster",
+  "spawn": {
+    "type": "hellas_bestiary:siren",
+    "minCount": 1,
+    "maxCount": 1,
+    "weight": 10
+  },
+  "structures": "minecraft:shipwreck"
+}

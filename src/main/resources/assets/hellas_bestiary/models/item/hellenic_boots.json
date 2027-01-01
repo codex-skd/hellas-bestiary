@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+	"layer0": "hellas_bestiary:item/hellenic_boots"
+  }
+}

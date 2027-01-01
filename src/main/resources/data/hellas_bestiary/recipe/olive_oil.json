@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:glass_bottle",
+    "hellas_bestiary:olives",
+    "hellas_bestiary:olives",
+    "hellas_bestiary:olives"
+  ],
+  "result": {
+    "id": "hellas_bestiary:olive_oil"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "#hellas_bestiary:has_spawn/hostile_non_nether",
+  "spawners": {
+    "type": "hellas_bestiary:minotaur",
+    "weight": 27,
+    "minCount": 2,
+    "maxCount": 5
+  }
+}

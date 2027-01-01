@@ -1,0 +1,16 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "hellas_bestiary:item/orthus_spawn_egg",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -11912668
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -8770002
+      }
+    ]
+  }
+}

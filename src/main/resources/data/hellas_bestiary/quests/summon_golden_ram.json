@@ -1,0 +1,9 @@
+{
+  "disabled": false,
+  "description": "quest.hellas_bestiary.summon_golden_ram",
+  "components": [
+    "quest.hellas_bestiary.summon_golden_ram.line1",
+    "quest.hellas_bestiary.summon_golden_ram.line2",
+    "quest.hellas_bestiary.summon_golden_ram.line3"
+  ]
+}

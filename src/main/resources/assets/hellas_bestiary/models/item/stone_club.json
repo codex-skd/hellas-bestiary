@@ -1,0 +1,6 @@
+{
+  "parent": "hellas_bestiary:item/club",
+  "textures": {
+    "spikes": "minecraft:block/stone"
+  }
+}

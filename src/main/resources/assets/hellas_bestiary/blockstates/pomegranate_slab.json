@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "type=bottom": { "model": "hellas_bestiary:block/pomegranate_slab" },
+    "type=double": { "model": "hellas_bestiary:block/pomegranate_planks" },
+    "type=top": { "model": "hellas_bestiary:block/pomegranate_slab_top" }
+  }
+}

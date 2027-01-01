@@ -1,0 +1,16 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "hellas_bestiary:item/cerastes_spawn_egg",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -4216454
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -8754619
+      }
+    ]
+  }
+}

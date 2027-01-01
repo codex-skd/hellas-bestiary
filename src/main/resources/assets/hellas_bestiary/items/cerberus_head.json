@@ -1,0 +1,10 @@
+{
+  "model": {
+    "type": "minecraft:special",
+    "base": "hellas_bestiary:item/cerberus_head",
+    "model": {
+      "type": "hellas_bestiary:head",
+      "kind": "cerberus"
+    }
+  }
+}

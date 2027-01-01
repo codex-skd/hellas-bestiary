@@ -1,0 +1,16 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "hellas_bestiary:item/cyprian_spawn_egg",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -12306906
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -8182497
+      }
+    ]
+  }
+}

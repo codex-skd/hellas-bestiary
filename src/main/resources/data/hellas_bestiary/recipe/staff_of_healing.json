@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    ".O.",
+    "#/#",
+    "#/#"
+  ],
+  "key": {
+    "#": "hellas_bestiary:snakeskin",
+    "/": "#c:rods/wooden",
+    "O": "minecraft:golden_apple",
+    ".": "minecraft:ghast_tear"
+  },
+  "result": {
+    "id": "hellas_bestiary:staff_of_healing"
+  }
+}

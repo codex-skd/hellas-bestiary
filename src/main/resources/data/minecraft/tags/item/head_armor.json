@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "hellas_bestiary:hellenic_helmet",
+    "hellas_bestiary:snakeskin_helmet",
+    "hellas_bestiary:helm_of_darkness",
+    "hellas_bestiary:nemean_lion_hide"
+  ]
+}

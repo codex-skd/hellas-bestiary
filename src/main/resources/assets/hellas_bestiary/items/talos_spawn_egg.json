@@ -1,0 +1,16 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "hellas_bestiary:item/talos_spawn_egg",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -7640258
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -12636385
+      }
+    ]
+  }
+}

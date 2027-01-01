@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "#hellas_bestiary:has_spawn/brown_drakaina",
+    "#hellas_bestiary:has_spawn/green_drakaina"
+  ]
+}

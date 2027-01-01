@@ -1,0 +1,9 @@
+{
+  "disabled": false,
+  "description": "quest.hellas_bestiary.summon_geryon",
+  "components": [
+    "quest.hellas_bestiary.summon_geryon.line1",
+    "quest.hellas_bestiary.summon_geryon.line2",
+    "quest.hellas_bestiary.summon_geryon.line3"
+  ]
+}

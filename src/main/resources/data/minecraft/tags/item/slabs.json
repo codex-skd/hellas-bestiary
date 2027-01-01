@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "hellas_bestiary:marble_slab",
+    "hellas_bestiary:polished_marble_slab",
+    "hellas_bestiary:limestone_slab",
+    "hellas_bestiary:polished_limestone_slab"
+  ]
+}

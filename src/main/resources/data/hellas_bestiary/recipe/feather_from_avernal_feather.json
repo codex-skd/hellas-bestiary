@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "hellas_bestiary:avernal_feather"
+  ],
+  "result": {
+    "id": "minecraft:feather"
+  }
+}

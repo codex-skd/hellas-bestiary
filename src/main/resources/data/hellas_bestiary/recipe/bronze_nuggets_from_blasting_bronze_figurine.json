@@ -1,0 +1,11 @@
+{
+  "group": "hellas_bestiary:bronze",
+  "type": "minecraft:blasting",
+  "ingredient": "hellas_bestiary:bronze_figurine",
+  "result": {
+    "count": 6,
+    "id": "hellas_bestiary:bronze_nugget"
+  },
+  "experience": 0.2,
+  "cookingtime": 100
+}

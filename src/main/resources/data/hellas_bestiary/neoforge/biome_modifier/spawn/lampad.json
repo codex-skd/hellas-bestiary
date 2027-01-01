@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "#c:is_nether_forest",
+  "spawners": {
+    "type": "hellas_bestiary:lampad",
+    "weight": 26,
+    "minCount": 2,
+    "maxCount": 5
+  }
+}

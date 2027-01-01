@@ -1,0 +1,13 @@
+{
+  "type": "hellas_bestiary:quest",
+  "conditions": [
+    {
+      "condition": "minecraft:random_chance",
+      "chance": 0.14
+    }
+  ],
+  "paths": [
+    "hellas_bestiary:entities/centaur"
+  ],
+  "count": 1
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "block/inner_stairs",
+  "textures": {
+    "bottom": "hellas_bestiary:block/polished_marble",
+    "top": "hellas_bestiary:block/polished_marble",
+    "side": "hellas_bestiary:block/polished_marble"
+  }
+}

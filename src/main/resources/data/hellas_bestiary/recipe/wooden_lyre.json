@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "/O/",
+    "/O/",
+    " # "
+  ],
+  "key": {
+    "/": "#c:rods/wooden",
+    "#": "#minecraft:planks",
+    "O": "minecraft:string"
+  },
+  "result": {
+    "id": "hellas_bestiary:wooden_lyre"
+  }
+}

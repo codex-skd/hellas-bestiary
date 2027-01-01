@@ -1,0 +1,35 @@
+package com.skd.hellasbestiary.client.entity;
+
+import com.skd.hellasbestiary.client.entity.state.HBRenderState;
+import com.skd.hellasbestiary.HellasBestiary;
+import com.skd.hellasbestiary.client.entity.model.NymphModel;
+import com.skd.hellasbestiary.entity.Lampad;
+import com.skd.hellasbestiary.entity.util.NymphVariant;
+import net.minecraft.client.renderer.entity.EntityRendererProvider;
+import net.minecraft.client.renderer.entity.layers.ItemInHandLayer;
+import net.minecraft.resources.Identifier;
+
+import java.util.HashMap;
+import java.util.Map;
+
+public class LampadRenderer<T extends Lampad> extends HBMobRenderer<T, NymphModel<T>> {
+
+    public static final Map<NymphVariant, Identifier> TEXTURE_MAP = new HashMap<>();
+
+    static {
+        TEXTURE_MAP.put(Lampad.Variant.CRIMSON, Identifier.fromNamespaceAndPath(HellasBestiary.MOD_ID, "textures/entity/lampad/crimson.png"));
+        TEXTURE_MAP.put(Lampad.Variant.WARPED, Identifier.fromNamespaceAndPath(HellasBestiary.MOD_ID, "textures/entity/lampad/warped.png"));
+        TEXTURE_MAP.put(Lampad.Variant.POMEGRANATE, Identifier.fromNamespaceAndPath(HellasBestiary.MOD_ID, "textures/entity/lampad/pomegranate.png"));
+    }
+
+    public LampadRenderer(EntityRendererProvider.Context context) {
+        super(context, new NymphModel<>(context.bakeLayer(NymphModel.NYMPH_LAYER_LOCATION), false), 0.4F);
+        this.addLayer(new ItemInHandLayer<>(this));
+    }
+
+    @Override
+    public Identifier getTextureLocation(final HBRenderState<T> state) {
+        final T entity = state.entity;
+        return TEXTURE_MAP.getOrDefault(entity.getVariant(), TEXTURE_MAP.get(Lampad.Variant.CRIMSON));
+    }
+}

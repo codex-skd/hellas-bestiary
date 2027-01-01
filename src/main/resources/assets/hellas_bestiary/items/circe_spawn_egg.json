@@ -1,0 +1,16 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "hellas_bestiary:item/circe_spawn_egg",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -8108137
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -1522071
+      }
+    ]
+  }
+}

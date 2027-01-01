@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " OI",
+    " /O",
+    "/  "
+  ],
+  "key": {
+    "/": "#c:rods/wooden",
+    "I": "#c:ingots/gold",
+    "O": "minecraft:string"
+  },
+  "result": {
+    "id": "hellas_bestiary:golden_spear"
+  }
+}

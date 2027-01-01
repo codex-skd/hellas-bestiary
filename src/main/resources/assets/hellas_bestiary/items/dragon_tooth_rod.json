@@ -1,0 +1,14 @@
+{
+  "model": {
+    "type": "minecraft:condition",
+    "property": "hellas_bestiary:dragon_tooth_rod/cast",
+    "on_false": {
+      "type": "minecraft:model",
+      "model": "hellas_bestiary:item/dragon_tooth_rod"
+    },
+    "on_true": {
+      "type": "minecraft:model",
+      "model": "hellas_bestiary:item/dragon_tooth_rod_cast"
+    }
+  }
+}

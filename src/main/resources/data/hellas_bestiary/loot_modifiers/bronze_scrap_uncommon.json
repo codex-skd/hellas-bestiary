@@ -1,0 +1,17 @@
+{
+  "type": "hellas_bestiary:bronze_scrap",
+  "conditions": [
+    {
+      "condition": "minecraft:random_chance",
+      "chance": 0.26
+    }
+  ],
+  "paths": [
+    "minecraft:chests/village/",
+    "minecraft:chests/igloo_chest",
+    "minecraft:chests/jungle_temple",
+    "minecraft:chests/woodland_mansion"
+  ],
+  "item_tag": "hellas_bestiary:bronze_scrap",
+  "count": 1
+}

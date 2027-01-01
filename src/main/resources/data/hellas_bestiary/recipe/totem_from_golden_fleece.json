@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "hellas_bestiary:golden_fleece",
+    "minecraft:crying_obsidian",
+    "minecraft:emerald",
+    "hellas_bestiary:ichor"
+  ],
+  "result": {
+    "id": "minecraft:totem_of_undying"
+  }
+}

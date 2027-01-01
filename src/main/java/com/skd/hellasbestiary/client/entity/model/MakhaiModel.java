@@ -1,0 +1,92 @@
+package com.skd.hellasbestiary.client.entity.model;
+
+import com.skd.hellasbestiary.client.entity.state.HBRenderState;
+import com.skd.hellasbestiary.HellasBestiary;
+import net.minecraft.client.model.HumanoidModel;
+import net.minecraft.client.model.geom.ModelLayerLocation;
+import net.minecraft.client.model.geom.ModelPart;
+import net.minecraft.client.model.geom.PartPose;
+import net.minecraft.client.model.geom.builders.CubeDeformation;
+import net.minecraft.client.model.geom.builders.CubeListBuilder;
+import net.minecraft.client.model.geom.builders.LayerDefinition;
+import net.minecraft.client.model.geom.builders.MeshDefinition;
+import net.minecraft.client.model.geom.builders.PartDefinition;
+import net.minecraft.resources.Identifier;
+import net.minecraft.world.entity.LivingEntity;
+
+public class MakhaiModel<T extends LivingEntity> extends HBHumanoidModel<T> {
+    public static final ModelLayerLocation MAKHAI_MODEL_RESOURCE = new ModelLayerLocation(Identifier.fromNamespaceAndPath(HellasBestiary.MOD_ID, "makhai"), "makhai");
+
+    protected final ModelPart leftHead;
+    public final ModelPart frontRightArm;
+    public final ModelPart backRightArm;
+    public final ModelPart frontLeftArm;
+    public final ModelPart backLeftArm;
+
+    public MakhaiModel(ModelPart root) {
+        super(root);
+        this.leftHead = root.getChild("left_head");
+        this.frontRightArm = root.getChild("front_right_arm");
+        this.backRightArm = root.getChild("back_right_arm");
+        this.frontLeftArm = root.getChild("front_left_arm");
+        this.backLeftArm = root.getChild("back_left_arm");
+    }
+
+    public static LayerDefinition createBodyLayer() {
+        MeshDefinition meshdefinition = HumanoidModel.createMesh(CubeDeformation.NONE, 0.0F);
+        PartDefinition partdefinition = meshdefinition.getRoot();
+
+        partdefinition.addOrReplaceChild("head", CubeListBuilder.create().texOffs(0, 0).addBox(-4.0F, -8.0F, -4.0F, 8.0F, 8.0F, 8.0F, new CubeDeformation(0.0F)), PartPose.offsetAndRotation(-4.0F, 0.0F, 0.0F, 0.0F, 0.0F, -0.0436F));
+        partdefinition.getChild("head").addOrReplaceChild("hat", CubeListBuilder.create().texOffs(32, 0).addBox(-4.0F, -8.0F, -4.0F, 8.0F, 8.0F, 8.0F, new CubeDeformation(0.5F)), PartPose.ZERO);
+        partdefinition.addOrReplaceChild("left_head", CubeListBuilder.create().texOffs(0, 0).addBox(-4.0F, -8.0F, -4.0F, 8.0F, 8.0F, 8.0F, new CubeDeformation(0.0F)), PartPose.offsetAndRotation(4.0F, 0.0F, 0.0F, 0.0F, 0.0F, 0.1309F));
+
+        partdefinition.addOrReplaceChild("front_right_arm", CubeListBuilder.create().texOffs(40, 16).addBox(-3.0F, 0.0F, -2.0F, 4.0F, 12.0F, 4.0F, new CubeDeformation(0.0F)), PartPose.offsetAndRotation(-5.0F, 2.0F, 0.0F, -1.1345F, 0.5236F, -0.1745F));
+        partdefinition.addOrReplaceChild("right_arm", CubeListBuilder.create().texOffs(40, 16).addBox(-3.0F, 0.0F, -3.0F, 4.0F, 12.0F, 4.0F, new CubeDeformation(0.0F)), PartPose.offsetAndRotation(-4.0F, 2.0F, 0.0F, 1.1345F, -1.4835F, -0.48F));
+        partdefinition.addOrReplaceChild("back_right_arm", CubeListBuilder.create().texOffs(40, 16).addBox(-3.0F, -2.0F, -2.0F, 4.0F, 12.0F, 4.0F, new CubeDeformation(0.0F)), PartPose.offsetAndRotation(-5.0F, 2.0F, 0.0F, 1.0908F, 0.5672F, 0.9163F));
+
+        partdefinition.addOrReplaceChild("front_left_arm", CubeListBuilder.create().texOffs(40, 16).mirror().addBox(-1.0F, 0.0F, -2.0F, 4.0F, 12.0F, 4.0F, new CubeDeformation(0.0F)).mirror(false), PartPose.offsetAndRotation(5.0F, 3.0F, 0.0F, -0.6109F, -0.3491F, -0.1745F));
+        partdefinition.addOrReplaceChild("left_arm", CubeListBuilder.create().texOffs(40, 16).mirror().addBox(-2.0F, 0.0F, -2.0F, 4.0F, 12.0F, 4.0F, new CubeDeformation(0.0F)).mirror(false), PartPose.offsetAndRotation(4.0F, 2.0F, 0.0F, 1.0908F, 1.3963F, 0.2182F));
+        partdefinition.addOrReplaceChild("back_left_arm", CubeListBuilder.create().texOffs(40, 16).mirror().addBox(0.0F, -1.0F, -2.0F, 4.0F, 12.0F, 4.0F, new CubeDeformation(0.0F)).mirror(false), PartPose.offsetAndRotation(4.0F, 2.0F, 0.0F, 0.7854F, 0.0873F, -0.0873F));
+
+        partdefinition.addOrReplaceChild("body", CubeListBuilder.create().texOffs(16, 16).addBox(-4.0F, 0.0F, -2.0F, 8.0F, 12.0F, 4.0F, new CubeDeformation(0.0F)), PartPose.offset(0.0F, 0.0F, 0.0F));
+
+        partdefinition.addOrReplaceChild("right_leg", CubeListBuilder.create().texOffs(0, 16).addBox(-2.0F, 0.0F, -2.0F, 4.0F, 12.0F, 4.0F, new CubeDeformation(0.0F)), PartPose.offset(-1.9F, 12.0F, 0.0F));
+        partdefinition.addOrReplaceChild("left_leg", CubeListBuilder.create().texOffs(0, 16).mirror().addBox(-2.0F, 0.0F, -2.0F, 4.0F, 12.0F, 4.0F, new CubeDeformation(0.0F)).mirror(false), PartPose.offset(1.9F, 12.0F, 0.0F));
+
+        return LayerDefinition.create(meshdefinition, 64, 32);
+    }
+
+    @Override
+    public void setupAnim(final HBRenderState<T> state) {
+        super.setupAnim(state);
+        head.setPos(-4.0F, 0.0F, 0.0F);
+        leftHead.xRot = head.xRot;
+        leftHead.yRot = head.yRot * -1.0F + (float) Math.PI;
+        leftHead.zRot = head.zRot + 0.1309F;
+        float x = rightArm.xRot * 0.85F;
+        float y = rightArm.yRot * 0.85F;
+        float z = rightArm.zRot * 0.85F;
+        backRightArm.xRot = -x + 1.1345F;
+        backRightArm.yRot = -y + -1.5272F;
+        backRightArm.zRot = -z + -0.48F;
+        rightArm.xRot += -1.1345F;
+        rightArm.yRot += 0.5236F;
+        rightArm.zRot += -0.1745F;
+        frontRightArm.xRot = x + 1.0908F;
+        frontRightArm.yRot = y + 0.5672F;
+        frontRightArm.zRot = z + 0.9163F;
+        x = leftArm.xRot * 0.85F;
+        y = leftArm.yRot * 0.85F;
+        z = leftArm.zRot * 0.85F;
+        frontLeftArm.xRot = x + 1.0908F;
+        frontLeftArm.yRot = y + 1.3963F;
+        frontLeftArm.zRot = z + 0.2182F;
+        leftArm.setPos(5.0F, 3.0F, 0.0F);
+        leftArm.xRot += -0.6109F;
+        leftArm.yRot += -0.3491F;
+        leftArm.zRot += -0.1745F;
+        backLeftArm.xRot = -x + 0.7854F;
+        backLeftArm.yRot = -y + 0.0873F;
+        backLeftArm.zRot = -z + -0.0873F;
+    }
+}

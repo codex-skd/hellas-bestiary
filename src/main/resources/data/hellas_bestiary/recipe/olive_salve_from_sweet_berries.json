@@ -1,0 +1,37 @@
+{
+  "type": "hellas_bestiary:olive_salve",
+  "ingredients": [
+    "hellas_bestiary:olive_oil",
+    "minecraft:kelp",
+    "minecraft:sweet_berries"
+  ],
+  "result": {
+    "id": "hellas_bestiary:olive_salve"
+  },
+  "use_effect": {
+    "mob_effect": "minecraft:instant_health",
+    "duration": 1,
+    "weight": 1
+  },
+  "bonus_effects": [
+    {
+      "mob_effect": "minecraft:strength",
+      "amplifier": 0,
+      "duration": 250,
+      "weight": 2
+    },
+    {
+      "mob_effect": "minecraft:slowness",
+      "amplifier": 0,
+      "duration": 250,
+      "weight": 1
+    },
+    {
+      "mob_effect": "minecraft:poison",
+      "amplifier": 0,
+      "duration": 250,
+      "weight": 1
+    }
+  ],
+  "rolls": 1
+}

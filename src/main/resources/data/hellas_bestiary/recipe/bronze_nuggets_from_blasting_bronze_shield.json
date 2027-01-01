@@ -1,0 +1,11 @@
+{
+  "group": "hellas_bestiary:bronze",
+  "type": "minecraft:blasting",
+  "ingredient": "hellas_bestiary:bronze_shield",
+  "result": {
+    "count": 12,
+    "id": "hellas_bestiary:bronze_nugget"
+  },
+  "experience": 0.2,
+  "cookingtime": 100
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " F ",
+    "#O#",
+    "###"
+  ],
+  "key": {
+    "#": "minecraft:leather",
+    "F": "hellas_bestiary:avernal_feather",
+    "O": "hellas_bestiary:conch"
+  },
+  "result": {
+    "id": "hellas_bestiary:bag_of_wind"
+  }
+}

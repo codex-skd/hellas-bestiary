@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": "hellas_bestiary:polished_marble"
+  },
+  "result": {
+    "count": 6,
+    "id": "hellas_bestiary:polished_marble_slab"
+  },
+  "category": "building"
+}

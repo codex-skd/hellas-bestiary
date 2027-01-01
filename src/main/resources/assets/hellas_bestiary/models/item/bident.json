@@ -1,0 +1,6 @@
+{
+  "parent": "hellas_bestiary:item/spear_in_hand",
+  "textures": {
+    "spear": "hellas_bestiary:item/bident"
+  }
+}

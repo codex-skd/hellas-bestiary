@@ -1,0 +1,16 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "hellas_bestiary:item/cretan_minotaur_spawn_egg",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -9745875
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -5010869
+      }
+    ]
+  }
+}

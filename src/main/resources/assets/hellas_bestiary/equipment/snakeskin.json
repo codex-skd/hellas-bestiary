@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "hellas_bestiary:snakeskin"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "hellas_bestiary:snakeskin"
+      }
+    ]
+  }
+}

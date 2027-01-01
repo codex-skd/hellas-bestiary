@@ -1,0 +1,59 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:wither",
+    "minecraft:ender_dragon",
+    {
+      "id": "hellas_bestiary:arachne",
+      "required": false
+    },
+    {
+      "id": "hellas_bestiary:charybdis",
+      "required": false
+    },
+    {
+      "id": "hellas_bestiary:cerberus",
+      "required": false
+    },
+    {
+      "id": "hellas_bestiary:circe",
+      "required": false
+    },
+    {
+      "id": "hellas_bestiary:cretan_minotaur",
+      "required": false
+    },
+    {
+      "id": "hellas_bestiary:geryon",
+      "required": false
+    },
+    {
+      "id": "hellas_bestiary:giant_boar",
+      "required": false
+    },
+    {
+      "id": "hellas_bestiary:hydra",
+      "required": false
+    },
+    {
+      "id": "hellas_bestiary:medusa",
+      "required": false
+    },
+    {
+      "id": "hellas_bestiary:nemean_lion",
+      "required": false
+    },
+    {
+      "id": "hellas_bestiary:python",
+      "required": false
+    },
+    {
+      "id": "hellas_bestiary:scylla",
+      "required": false
+    },
+    {
+      "id": "hellas_bestiary:talos",
+      "required": false
+    }
+  ]
+}

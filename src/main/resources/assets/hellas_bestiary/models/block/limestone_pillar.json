@@ -1,0 +1,8 @@
+{
+  "parent": "hellas_bestiary:block/pillar",
+  "textures": {
+	  "side": "hellas_bestiary:block/limestone_pillar",
+      "top": "hellas_bestiary:block/polished_limestone",
+      "bottom": "hellas_bestiary:block/polished_limestone"
+    }
+}

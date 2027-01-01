@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/door_top_left_open",
+  "textures": {
+    "bottom": "hellas_bestiary:block/olive_door_bottom",
+    "top": "hellas_bestiary:block/olive_door_top"
+  }
+}

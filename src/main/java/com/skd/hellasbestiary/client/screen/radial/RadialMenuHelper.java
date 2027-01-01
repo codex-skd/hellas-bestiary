@@ -1,0 +1,140 @@
+package com.skd.hellasbestiary.client.screen.radial;
+
+import net.minecraft.client.gui.Font;
+import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.gui.render.TextureSetup;
+import net.minecraft.client.gui.screens.Screen;
+import net.minecraft.client.renderer.RenderPipelines;
+import org.apache.logging.log4j.util.TriConsumer;
+import org.joml.Matrix3x2f;
+
+import java.util.List;
+
+/**
+ * Adapted from https://github.com/gigaherz/ToolBelt under the following license:
+ * <p>
+ * Copyright (c) 2015, David Quintana <gigaherz@gmail.com>
+ * All rights reserved.
+ * <p>
+ * Redistribution and use in source and binary forms, with or without
+ * modification, are permitted provided that the following conditions are met:
+ * * Redistributions of source code must retain the above copyright
+ * notice, this list of conditions and the following disclaimer.
+ * * Redistributions in binary form must reproduce the above copyright
+ * notice, this list of conditions and the following disclaimer in the
+ * documentation and/or other materials provided with the distribution.
+ * * Neither the name of the author nor the
+ * names of the contributors may be used to endorse or promote products
+ * derived from this software without specific prior written permission.
+ * <p>
+ * THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
+ * ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
+ * WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+ * DISCLAIMED. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY
+ * DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
+ * (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
+ * LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND
+ * ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+ * (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+ * SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+ */
+public final class RadialMenuHelper {
+
+    private static final double TWO_PI = 2.0 * Math.PI;
+
+    public final int backgroundColor;
+    public final int backgroundColorHover;
+
+    private Screen screen;
+    private DrawingContext.IDrawingHelper drawingHelper;
+    private List<RadialMenuItem> items;
+    private float radiusIn;
+    private float radiusOut;
+    private float itemRadius;
+
+    public RadialMenuHelper(final Screen screen, List<RadialMenuItem> items,
+                            final float radiusIn, final float radiusOut,
+                            final int backgroundColor, final int backgroundColorHover) {
+        this.screen = screen;
+        this.drawingHelper = (guiGraphics, mouseX, mouseY) -> {};
+        this.items = items;
+        this.radiusIn = radiusIn;
+        this.radiusOut = radiusOut;
+        this.itemRadius = (radiusOut + radiusIn) / 2.0F;
+        this.backgroundColor = backgroundColor;
+        this.backgroundColorHover = backgroundColorHover;
+    }
+
+    public void drawBackground(GuiGraphicsExtractor graphics, float x, float y) {
+        iterateVisible((item, s, e) -> {
+            int color = item.isHovered() ? backgroundColorHover : backgroundColor;
+            graphics.submitGuiElementRenderState(new RadialSectorRenderState(
+                    RenderPipelines.GUI, TextureSetup.noTexture(), new Matrix3x2f(graphics.pose()),
+                    x, y, radiusIn, radiusOut, s, e, color, graphics.peekScissorStack()));
+        });
+    }
+
+    public void drawItems(GuiGraphicsExtractor graphics, int x, int y, int width, int height, Font font)
+    {
+        iterateVisible((item, s, e) -> {
+            float middle = (s + e) * 0.5f;
+            float posX = x + itemRadius * (float) Math.cos(middle);
+            float posY = y + itemRadius * (float) Math.sin(middle);
+
+            DrawingContext context = new DrawingContext(graphics, width, height, posX, posY, font, drawingHelper);
+            item.draw(context);
+        });
+    }
+
+    private void iterateVisible(TriConsumer<RadialMenuItem, Float, Float> consumer) {
+        int numItems = items.size();
+        for (int i = 0; i < numItems; i++) {
+            float s = (float) getAngleFor(i - 0.5, numItems);
+            float e = (float) getAngleFor(i + 0.5, numItems);
+
+            RadialMenuItem item = items.get(i);
+            consumer.accept(item, s, e);
+        }
+    }
+
+    public void processMouse(float x, float y, int mouseX, int mouseY) {
+        int numItems = items.size();
+        double a = Math.atan2(mouseY - y, mouseX - x);
+        double d = Math.sqrt(Math.pow(mouseX - x, 2) + Math.pow(mouseY - y, 2));
+        if (numItems > 0) {
+            double s0 = getAngleFor(0 - 0.5, numItems);
+            double s1 = getAngleFor(numItems - 0.5, numItems);
+            while (a < s0) {
+                a += TWO_PI;
+            }
+            while (a >= s1) {
+                a -= TWO_PI;
+            }
+        }
+
+        int hovered = -1;
+        for (int i = 0; i < numItems; i++) {
+            float s = (float) getAngleFor(i - 0.5, numItems);
+            float e = (float) getAngleFor(i + 0.5, numItems);
+
+            if (a >= s && a < e && d >= radiusIn && (d < radiusOut)) {
+                hovered = i;
+                break;
+            }
+        }
+        setHovered(hovered);
+    }
+
+    private void setHovered(int which) {
+        for (int i = 0; i < items.size(); i++) {
+            items.get(i).setHovered(i == which);
+        }
+    }
+
+    private double getAngleFor(double i, int numItems) {
+        if (numItems == 0)
+            return 0;
+        double angle = ((i / numItems) + 0.25) * TWO_PI + Math.PI;
+        return angle;
+    }
+}

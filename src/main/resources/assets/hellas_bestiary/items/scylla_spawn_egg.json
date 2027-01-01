@@ -1,0 +1,16 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "hellas_bestiary:item/scylla_spawn_egg",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -11896213
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -13682097
+      }
+    ]
+  }
+}

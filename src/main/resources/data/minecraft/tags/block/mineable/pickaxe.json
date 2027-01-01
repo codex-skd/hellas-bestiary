@@ -1,0 +1,28 @@
+{
+  "replace": false,
+  "values": [
+    "hellas_bestiary:limestone",
+    "hellas_bestiary:limestone_slab",
+    "hellas_bestiary:limestone_stairs",
+    "hellas_bestiary:polished_limestone",
+    "hellas_bestiary:polished_limestone_slab",
+    "hellas_bestiary:polished_limestone_stairs",
+    "hellas_bestiary:limestone_pillar",
+    "hellas_bestiary:marble",
+    "hellas_bestiary:marble_slab",
+    "hellas_bestiary:marble_stairs",
+    "hellas_bestiary:polished_marble",
+    "hellas_bestiary:polished_marble_slab",
+    "hellas_bestiary:polished_marble_stairs",
+    "hellas_bestiary:marble_pillar",
+    "hellas_bestiary:cretan_stone",
+    "hellas_bestiary:chiseled_cretan_stone",
+    "hellas_bestiary:polished_cretan_stone",
+    "hellas_bestiary:cracked_polished_cretan_stone",
+    "hellas_bestiary:cretan_stone_brick",
+    "hellas_bestiary:chiseled_cretan_stone_brick",
+    "hellas_bestiary:cracked_cretan_stone_brick",
+    "hellas_bestiary:bronze_block",
+    "hellas_bestiary:ichor_infused_gearbox"
+  ]
+}

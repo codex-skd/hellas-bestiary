@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "hellas_bestiary:block/polished_limestone_slab"
+    },
+    "type=double": {
+      "model": "hellas_bestiary:block/polished_limestone"
+    },
+    "type=top": {
+      "model": "hellas_bestiary:block/polished_limestone_slab_top"
+    }
+  }
+}
