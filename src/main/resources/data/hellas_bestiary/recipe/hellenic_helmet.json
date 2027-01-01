@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "V#V",
+    "# #"
+  ],
+  "key": {
+    "#": "#c:ingots/copper",
+    "V": "#c:ingots/bronze"
+  },
+  "result": {
+    "id": "hellas_bestiary:hellenic_helmet",
+    "count": 1
+  }
+}

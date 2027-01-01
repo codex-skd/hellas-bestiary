@@ -1,0 +1,22 @@
+{
+  "replace": false,
+  "values": [
+    "hellas_bestiary:terracotta_vase",
+    "hellas_bestiary:white_terracotta_vase",
+    "hellas_bestiary:orange_terracotta_vase",
+    "hellas_bestiary:magenta_terracotta_vase",
+    "hellas_bestiary:light_blue_terracotta_vase",
+    "hellas_bestiary:yellow_terracotta_vase",
+    "hellas_bestiary:lime_terracotta_vase",
+    "hellas_bestiary:pink_terracotta_vase",
+    "hellas_bestiary:gray_terracotta_vase",
+    "hellas_bestiary:light_gray_terracotta_vase",
+    "hellas_bestiary:cyan_terracotta_vase",
+    "hellas_bestiary:purple_terracotta_vase",
+    "hellas_bestiary:blue_terracotta_vase",
+    "hellas_bestiary:brown_terracotta_vase",
+    "hellas_bestiary:green_terracotta_vase",
+    "hellas_bestiary:red_terracotta_vase",
+    "hellas_bestiary:black_terracotta_vase"
+  ]
+}

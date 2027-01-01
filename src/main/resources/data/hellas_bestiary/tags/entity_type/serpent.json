@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "hellas_bestiary:hydra",
+      "required": false
+    },
+    {
+      "id": "hellas_bestiary:hydra_head",
+      "required": false
+    },
+    {
+      "id": "hellas_bestiary:python",
+      "required": false
+    },
+    {
+      "id": "hellas_bestiary:drakaina",
+      "required": false
+    },
+    {
+      "id": "hellas_bestiary:gorgon",
+      "required": false
+    }
+  ]
+}

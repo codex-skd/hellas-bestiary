@@ -1,0 +1,112 @@
+{
+  "values": {
+    "hellas_bestiary:olive_log": {
+      "transformer": "minecraft:axe",
+      "transform_data": {
+        "block_state_provider": {
+          "type": "minecraft:rule_based",
+          "rules": [
+            {
+              "if_true": {
+                "type": "minecraft:matching_blocks",
+                "blocks": "hellas_bestiary:olive_log"
+              },
+              "then": {
+                "type": "minecraft:copy_properties",
+                "source": {
+                  "id": "hellas_bestiary:stripped_olive_log",
+                  "properties": {
+                    "axis": "y"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "sound": "minecraft:item.axe.strip",
+        "item_damage_per_use": 1
+      }
+    },
+    "hellas_bestiary:olive_wood": {
+      "transformer": "minecraft:axe",
+      "transform_data": {
+        "block_state_provider": {
+          "type": "minecraft:rule_based",
+          "rules": [
+            {
+              "if_true": {
+                "type": "minecraft:matching_blocks",
+                "blocks": "hellas_bestiary:olive_wood"
+              },
+              "then": {
+                "type": "minecraft:copy_properties",
+                "source": {
+                  "id": "hellas_bestiary:stripped_olive_wood",
+                  "properties": {
+                    "axis": "y"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "sound": "minecraft:item.axe.strip",
+        "item_damage_per_use": 1
+      }
+    },
+    "hellas_bestiary:pomegranate_log": {
+      "transformer": "minecraft:axe",
+      "transform_data": {
+        "block_state_provider": {
+          "type": "minecraft:rule_based",
+          "rules": [
+            {
+              "if_true": {
+                "type": "minecraft:matching_blocks",
+                "blocks": "hellas_bestiary:pomegranate_log"
+              },
+              "then": {
+                "type": "minecraft:copy_properties",
+                "source": {
+                  "id": "hellas_bestiary:stripped_pomegranate_log",
+                  "properties": {
+                    "axis": "y"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "sound": "minecraft:item.axe.strip",
+        "item_damage_per_use": 1
+      }
+    },
+    "hellas_bestiary:pomegranate_wood": {
+      "transformer": "minecraft:axe",
+      "transform_data": {
+        "block_state_provider": {
+          "type": "minecraft:rule_based",
+          "rules": [
+            {
+              "if_true": {
+                "type": "minecraft:matching_blocks",
+                "blocks": "hellas_bestiary:pomegranate_wood"
+              },
+              "then": {
+                "type": "minecraft:copy_properties",
+                "source": {
+                  "id": "hellas_bestiary:stripped_pomegranate_wood",
+                  "properties": {
+                    "axis": "y"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "sound": "minecraft:item.axe.strip",
+        "item_damage_per_use": 1
+      }
+    }
+  }
+}

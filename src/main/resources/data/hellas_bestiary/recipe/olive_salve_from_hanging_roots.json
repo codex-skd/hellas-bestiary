@@ -1,0 +1,37 @@
+{
+  "type": "hellas_bestiary:olive_salve",
+  "ingredients": [
+    "hellas_bestiary:olive_oil",
+    "minecraft:kelp",
+    "minecraft:hanging_roots"
+  ],
+  "result": {
+    "id": "hellas_bestiary:olive_salve"
+  },
+  "use_effect": {
+    "mob_effect": "minecraft:health_boost",
+    "duration": 250,
+    "weight": 1
+  },
+  "bonus_effects": [
+    {
+      "mob_effect": "minecraft:regeneration",
+      "amplifier": 0,
+      "duration": 250,
+      "weight": 2
+    },
+    {
+      "mob_effect": "minecraft:mining_fatigue",
+      "amplifier": 0,
+      "duration": 250,
+      "weight": 1
+    },
+    {
+      "mob_effect": "hellas_bestiary:slow_swim",
+      "amplifier": 0,
+      "duration": 250,
+      "weight": 1
+    }
+  ],
+  "rolls": 1
+}

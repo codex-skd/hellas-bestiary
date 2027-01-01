@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " ~A",
+    "#/~",
+    "/# "
+  ],
+  "key": {
+    "A": "hellas_bestiary:pinecone",
+    "~": "hellas_bestiary:golden_string",
+    "#": "#minecraft:leaves",
+    "/": "#c:rods/wooden"
+  },
+  "result": {
+    "id": "hellas_bestiary:thyrsus"
+  }
+}

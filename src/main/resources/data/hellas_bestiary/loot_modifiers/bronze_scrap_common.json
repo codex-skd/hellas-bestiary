@@ -1,0 +1,26 @@
+{
+  "type": "hellas_bestiary:bronze_scrap",
+  "paths": [
+    "minecraft:chests/abandoned_mineshaft",
+    "minecraft:chests/buried_treasure",
+    "minecraft:chests/desert_pyramid",
+    "minecraft:chests/shipwreck_supply",
+    "minecraft:chests/shipwreck_treasure",
+    "minecraft:chests/simple_dungeon",
+    "minecraft:chests/stronghold_corridor",
+    "minecraft:chests/stronghold_crossing",
+    "minecraft:chests/underwater_ruin_big",
+    "minecraft:chests/underwater_ruin_small",
+    "hellas_bestiary:chests/"
+  ],
+  "item_tag": "hellas_bestiary:bronze_scrap",
+  "count": {
+    "type": "minecraft:uniform",
+    "min_inclusive": 1,
+    "max_inclusive": 2
+  },
+  "condition": {
+    "type": "minecraft:random_chance",
+    "chance": 0.68
+  }
+}

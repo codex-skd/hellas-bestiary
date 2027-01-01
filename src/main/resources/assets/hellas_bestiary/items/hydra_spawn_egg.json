@@ -1,0 +1,16 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "hellas_bestiary:item/hydra_spawn_egg",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -13673926
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -15852270
+      }
+    ]
+  }
+}

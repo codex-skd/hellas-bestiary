@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "hellas_bestiary:item/spawn_egg",
+    "layer1": "hellas_bestiary:item/spawn_egg_overlay"
+  }
+}

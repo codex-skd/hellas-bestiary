@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "sticks",
+  "pattern": [
+    "#",
+    "#"
+  ],
+  "key": {
+    "#": "hellas_bestiary:reeds"
+  },
+  "result": {
+    "count": 1,
+    "id": "minecraft:stick"
+  },
+  "category": "misc"
+}

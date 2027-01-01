@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": "hellas_bestiary:limestone"
+  },
+  "result": {
+    "count": 6,
+    "id": "hellas_bestiary:limestone_slab"
+  },
+  "category": "building"
+}

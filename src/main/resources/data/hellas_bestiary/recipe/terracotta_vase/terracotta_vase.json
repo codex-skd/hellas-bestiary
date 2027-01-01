@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "# #",
+    " # "
+  ],
+  "key": {
+    "#": "minecraft:terracotta"
+  },
+  "result": {
+    "count": 3,
+    "id": "hellas_bestiary:terracotta_vase"
+  }
+}

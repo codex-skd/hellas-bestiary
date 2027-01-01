@@ -1,0 +1,8 @@
+{
+  "disabled": false,
+  "description": "quest.hellas_bestiary.craft_bronze_ingot",
+  "components": [
+    "quest.hellas_bestiary.craft_bronze_ingot.line1",
+    "quest.hellas_bestiary.craft_bronze_ingot.line2"
+  ]
+}

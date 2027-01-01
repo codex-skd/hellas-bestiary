@@ -1,0 +1,32 @@
+{
+  "anvil_cost": 1,
+  "description": {
+    "translate": "enchantment.hellas_bestiary.smashing"
+  },
+  "effects": {
+    "minecraft:post_attack": [
+      {
+        "affected": "victim",
+        "enchanted": "attacker",
+        "effect": {
+          "type": "hellas_bestiary:smashing"
+        }
+      }
+    ]
+  },
+  "max_cost": {
+    "base": 999,
+    "per_level_above_first": 0
+  },
+  "max_level": 3,
+  "min_cost": {
+    "base": 999,
+    "per_level_above_first": 0
+  },
+  "primary_items": "#hellas_bestiary:enchantable/club",
+  "slots": [
+    "mainhand"
+  ],
+  "supported_items": "#hellas_bestiary:enchantable/club",
+  "weight": 1
+}

@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": "minecraft:netherite_upgrade_smithing_template",
+  "base": "hellas_bestiary:diamond_spear",
+  "addition": "#c:ingots/netherite",
+  "result": {
+    "id": "hellas_bestiary:netherite_spear"
+  }
+}

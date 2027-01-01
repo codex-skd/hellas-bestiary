@@ -1,0 +1,16 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "hellas_bestiary:item/satyr_spawn_egg",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -7644629
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -10732770
+      }
+    ]
+  }
+}

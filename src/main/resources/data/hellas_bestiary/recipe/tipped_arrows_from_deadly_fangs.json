@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "hellas_bestiary:deadly_fang",
+    "minecraft:arrow",
+    "minecraft:arrow"
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:tipped_arrow",
+    "components": {
+      "minecraft:potion_contents": {
+        "potion": "minecraft:poison"
+      }
+    }
+  }
+}

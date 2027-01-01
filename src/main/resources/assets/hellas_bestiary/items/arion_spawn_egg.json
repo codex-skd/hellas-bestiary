@@ -1,0 +1,16 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "hellas_bestiary:item/arion_spawn_egg",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -7577031
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -1514808
+      }
+    ]
+  }
+}

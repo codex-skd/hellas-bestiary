@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "wooden_trapdoor",
+  "pattern": [
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": "hellas_bestiary:pomegranate_planks"
+  },
+  "result": {
+    "count": 2,
+    "id": "hellas_bestiary:pomegranate_trapdoor"
+  },
+  "category": "redstone"
+}

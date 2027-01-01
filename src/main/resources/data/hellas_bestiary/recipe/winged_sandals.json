@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    ".Q.",
+    "FBF"
+  ],
+  "key": {
+    "F": "minecraft:feather",
+    "Q": "hellas_bestiary:bag_of_wind",
+    "B": "minecraft:leather_boots",
+    ".": "hellas_bestiary:ichor"
+  },
+  "result": {
+    "id": "hellas_bestiary:winged_sandals",
+    "count": 1
+  }
+}

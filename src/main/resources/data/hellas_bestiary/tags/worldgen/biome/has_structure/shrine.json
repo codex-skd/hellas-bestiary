@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    "#c:is_plains",
+    "#c:is_tree/coniferous",
+    "#c:is_plateau",
+    "#c:is_dry/overworld",
+    "#c:is_mushroom",
+    "#c:is_swamp",
+    "#minecraft:is_savanna",
+    "#minecraft:is_badlands",
+    "#minecraft:is_taiga",
+    "#minecraft:is_mountain",
+    "#minecraft:is_beach",
+    "minecraft:dark_forest"
+  ]
+}

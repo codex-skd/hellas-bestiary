@@ -1,0 +1,16 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "hellas_bestiary:item/unicorn_spawn_egg",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -527642
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -2502746
+      }
+    ]
+  }
+}

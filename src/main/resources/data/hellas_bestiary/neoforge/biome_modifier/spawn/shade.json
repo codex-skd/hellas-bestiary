@@ -1,0 +1,9 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "#hellas_bestiary:has_spawn/shade",
+  "spawners": {
+    "type": "hellas_bestiary:shade",
+    "weight": 3,
+    "count": 1
+  }
+}

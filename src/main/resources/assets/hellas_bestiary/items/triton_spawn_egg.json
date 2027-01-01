@@ -1,0 +1,16 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "hellas_bestiary:item/triton_spawn_egg",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -13664915
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -4139853
+      }
+    ]
+  }
+}

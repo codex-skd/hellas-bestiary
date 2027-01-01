@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": "hellas_bestiary:golden_string"
+  },
+  "result": {
+    "id": "hellas_bestiary:golden_ball"
+  }
+}

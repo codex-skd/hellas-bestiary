@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "bark",
+  "pattern": [
+    "##",
+    "##"
+  ],
+  "key": {
+    "#": "hellas_bestiary:stripped_olive_log"
+  },
+  "result": {
+    "count": 3,
+    "id": "hellas_bestiary:stripped_olive_wood"
+  },
+  "category": "building"
+}

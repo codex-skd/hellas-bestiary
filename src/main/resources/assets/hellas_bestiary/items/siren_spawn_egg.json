@@ -1,0 +1,16 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "hellas_bestiary:item/siren_spawn_egg",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -9265262
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -13008826
+      }
+    ]
+  }
+}

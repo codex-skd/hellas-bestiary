@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "S",
+    "/",
+    "F"
+  ],
+  "key": {
+    "/": "#c:rods/wooden",
+    "F": "minecraft:feather",
+    "S": "hellas_bestiary:deadly_fang"
+  },
+  "result": {
+    "count": 2,
+    "id": "minecraft:tipped_arrow",
+    "components": {
+      "minecraft:potion_contents": {
+        "potion": "minecraft:poison"
+      }
+    }
+  }
+}

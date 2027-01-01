@@ -1,0 +1,10 @@
+{
+  "disabled": false,
+  "description": "quest.hellas_bestiary.summon_cerberus",
+  "components": [
+    "quest.hellas_bestiary.summon_cerberus.line1",
+    "quest.hellas_bestiary.summon_cerberus.line2",
+    "quest.hellas_bestiary.summon_cerberus.line3",
+    "quest.hellas_bestiary.summon_cerberus.line4"
+  ]
+}

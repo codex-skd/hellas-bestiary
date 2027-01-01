@@ -1,0 +1,34 @@
+{
+  "structures": [
+    {
+      "structure": "hellas_bestiary:satyr_camp",
+      "weight": 2
+    },
+    {
+      "structure": "hellas_bestiary:ara_camp",
+      "weight": 2
+    },
+    {
+      "structure": "hellas_bestiary:centaur_camp",
+      "weight": 2
+    },
+    {
+      "structure": "hellas_bestiary:harpy_grove",
+      "weight": 1
+    },
+    {
+      "structure": "hellas_bestiary:gigante_camp",
+      "weight": 1
+    },
+    {
+      "structure": "hellas_bestiary:cyclops_cave",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 15,
+    "separation": 9,
+    "salt": 188482002
+  }
+}

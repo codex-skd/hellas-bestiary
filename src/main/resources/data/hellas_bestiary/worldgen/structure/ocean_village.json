@@ -1,0 +1,53 @@
+{
+  "type": "hellas_bestiary:ocean_village",
+  "biomes": "#minecraft:has_structure/ocean_ruin_cold",
+  "step": "surface_structures",
+  "terrain_adaptation": "beard_thin",
+  "start_pool": "hellas_bestiary:ocean_village/start",
+  "size": 3,
+  "start_height": {
+    "absolute": 0
+  },
+  "project_start_to_heightmap": "OCEAN_FLOOR_WG",
+  "max_distance_from_center": 80,
+  "min_distance_below_sea_level": 14,
+  "spawn_overrides": {
+    "creature": {
+      "bounding_box": "full",
+      "spawns": [
+        {
+          "type": "hellas_bestiary:triton",
+          "weight": 8,
+          "count": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 1,
+            "max_inclusive": 2
+          }
+        },
+        {
+          "type": "minecraft:cod",
+          "weight": 10,
+          "count": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 3,
+            "max_inclusive": 5
+          }
+        },
+        {
+          "type": "minecraft:squid",
+          "weight": 10,
+          "count": {
+            "type": "minecraft:uniform",
+            "min_inclusive": 1,
+            "max_inclusive": 2
+          }
+        },
+        {
+          "type": "minecraft:axolotl",
+          "weight": 1,
+          "count": 1
+        }
+      ]
+    }
+  }
+}

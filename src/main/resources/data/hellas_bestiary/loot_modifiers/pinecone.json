@@ -1,0 +1,56 @@
+{
+  "type": "hellas_bestiary:replace_drops",
+  "itemstack": {
+    "id": "hellas_bestiary:pinecone",
+    "count": 1
+  },
+  "replace": false,
+  "condition": {
+    "type": "minecraft:all_of",
+    "terms": [
+      {
+        "type": "minecraft:match_block",
+        "blocks": "minecraft:spruce_leaves"
+      },
+      {
+        "type": "minecraft:inverted",
+        "term": {
+          "type": "minecraft:any_of",
+          "terms": [
+            {
+              "type": "minecraft:match_tool",
+              "predicate": {
+                "items": "minecraft:shears"
+              }
+            },
+            {
+              "type": "minecraft:match_tool",
+              "predicate": {
+                "predicates": {
+                  "minecraft:enchantments": [
+                    {
+                      "enchantments": "minecraft:silk_touch",
+                      "levels": {
+                        "min": 1
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "minecraft:table_bonus",
+        "enchantment": "minecraft:fortune",
+        "chances": [
+          0.025,
+          0.0325,
+          0.043333336,
+          0.05
+        ]
+      }
+    ]
+  }
+}

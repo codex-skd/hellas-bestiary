@@ -1,0 +1,6 @@
+{
+  "parent": "item/handheld_rod",
+  "textures": {
+    "layer0": "hellas_bestiary:item/dragon_tooth_rod"
+  }
+}

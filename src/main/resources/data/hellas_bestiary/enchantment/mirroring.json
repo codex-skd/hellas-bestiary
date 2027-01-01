@@ -1,0 +1,22 @@
+{
+  "anvil_cost": 1,
+  "description": {
+    "translate": "enchantment.hellas_bestiary.mirroring"
+  },
+  "max_cost": {
+    "base": 20,
+    "per_level_above_first": 0
+  },
+  "max_level": 1,
+  "min_cost": {
+    "base": 10,
+    "per_level_above_first": 0
+  },
+  "primary_items": "#hellas_bestiary:enchantable/shield",
+  "slots": [
+    "mainhand",
+    "offhand"
+  ],
+  "supported_items": "#hellas_bestiary:enchantable/shield",
+  "weight": 5
+}

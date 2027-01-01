@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " OI",
+    " /O",
+    "/  "
+  ],
+  "key": {
+    "/": "#c:rods/wooden",
+    "I": "minecraft:flint",
+    "O": "minecraft:string"
+  },
+  "result": {
+    "id": "hellas_bestiary:flint_spear"
+  }
+}

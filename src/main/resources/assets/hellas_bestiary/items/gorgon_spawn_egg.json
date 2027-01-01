@@ -1,0 +1,16 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "hellas_bestiary:item/gorgon_spawn_egg",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -12752065
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -3680064
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 10,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "hellas_bestiary:satyr_camp/tent",
+        "projection": "rigid",
+        "processors": "hellas_bestiary:satyr_camp"
+      }
+    },
+    {
+      "weight": 8,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "hellas_bestiary:satyr_camp/tent_with_chest",
+        "projection": "rigid",
+        "processors": "hellas_bestiary:satyr_camp"
+      }
+    }
+  ]
+}

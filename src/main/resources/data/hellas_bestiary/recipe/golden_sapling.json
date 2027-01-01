@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "#minecraft:saplings",
+    "hellas_bestiary:golden_fleece"
+  ],
+  "result": {
+    "id": "hellas_bestiary:golden_sapling",
+    "count": 1
+  }
+}

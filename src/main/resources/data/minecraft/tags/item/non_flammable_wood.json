@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "#hellas_bestiary:pomegranate_logs",
+    "hellas_bestiary:pomegranate_door",
+    "hellas_bestiary:pomegranate_planks",
+    "hellas_bestiary:pomegranate_slab",
+    "hellas_bestiary:pomegranate_stairs",
+    "hellas_bestiary:pomegranate_trapdoor"
+  ]
+}

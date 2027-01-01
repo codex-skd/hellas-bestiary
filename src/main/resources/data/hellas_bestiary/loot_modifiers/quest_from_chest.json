@@ -1,0 +1,16 @@
+{
+  "type": "hellas_bestiary:quest",
+  "paths": [
+    "hellas_bestiary:chests/ara_tent",
+    "hellas_bestiary:chests/centaur_stable"
+  ],
+  "count": {
+    "type": "minecraft:uniform",
+    "min_inclusive": 1,
+    "max_inclusive": 2
+  },
+  "condition": {
+    "type": "minecraft:random_chance",
+    "chance": 0.78
+  }
+}

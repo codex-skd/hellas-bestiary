@@ -1,0 +1,16 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "hellas_bestiary:item/automaton_spawn_egg",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -7705793
+      },
+      {
+        "type": "minecraft:constant",
+        "value": -13684945
+      }
+    ]
+  }
+}

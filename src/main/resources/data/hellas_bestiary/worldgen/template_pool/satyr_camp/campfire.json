@@ -1,0 +1,14 @@
+{
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "hellas_bestiary:satyr_camp/campfire",
+        "projection": "terrain_matching",
+        "processors": "hellas_bestiary:satyr_camp"
+      }
+    }
+  ]
+}

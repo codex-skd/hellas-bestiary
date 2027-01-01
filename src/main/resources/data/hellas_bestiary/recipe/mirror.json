@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#",
+    "I"
+  ],
+  "key": {
+    "#": "minecraft:glass_pane",
+    "I": "#c:ingots/bronze"
+  },
+  "result": {
+    "id": "hellas_bestiary:mirror"
+  }
+}

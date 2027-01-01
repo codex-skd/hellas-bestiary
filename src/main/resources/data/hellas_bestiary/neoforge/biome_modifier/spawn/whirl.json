@@ -1,0 +1,9 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "#minecraft:is_ocean",
+  "spawners": {
+    "type": "hellas_bestiary:whirl",
+    "weight": 14,
+    "count": 1
+  }
+}

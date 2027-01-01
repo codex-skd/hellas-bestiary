@@ -1,0 +1,13 @@
+{
+  "pack": {
+    "description": "Hellas Bestiary resources",
+    "min_format": [
+      97,
+      0
+    ],
+    "max_format": [
+      121,
+      0
+    ]
+  }
+}

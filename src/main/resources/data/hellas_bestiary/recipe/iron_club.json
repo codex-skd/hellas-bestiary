@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "hellas_bestiary:wooden_club",
+    "#c:storage_blocks/iron"
+  ],
+  "result": {
+    "id": "hellas_bestiary:iron_club"
+  }
+}
