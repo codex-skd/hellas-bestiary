@@ -1,0 +1,18 @@
+{
+  "structures": [
+    {
+      "structure": "hellas_bestiary:limestone_shrine",
+      "weight": 1
+    },
+    {
+      "structure": "hellas_bestiary:marble_shrine",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 15,
+    "separation": 9,
+    "salt": 157187750
+  }
+}

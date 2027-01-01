@@ -1,0 +1,24 @@
+{
+  "parent":"forge:item/default",
+  "loader":"forge:separate_transforms",
+  "base": {
+    "parent": "hellas_bestiary:block/vase",
+	 "textures": {
+		"texture": "hellas_bestiary:item/greek_fire_3d"
+	 }
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "minecraft:item/generated",
+	  "textures": {
+		"layer0": "hellas_bestiary:item/greek_fire"
+	  }
+    },
+    "ground": {
+      "parent": "hellas_bestiary:block/vase",
+      "textures": {
+        "texture": "hellas_bestiary:item/greek_fire_3d"
+      }
+    }
+  }
+}

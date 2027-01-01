@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " O ",
+    "###",
+    "# #"
+  ],
+  "key": {
+    "#": {
+      "item": "hellas_bestiary:avernal_shard"
+    },
+    "O": {
+      "item": "hellas_bestiary:avernal_hide"
+    }
+  },
+  "result": {
+    "id": "hellas_bestiary:helm_of_darkness"
+  }
+}

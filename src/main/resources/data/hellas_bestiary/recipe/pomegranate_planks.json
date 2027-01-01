@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "planks",
+  "ingredients": [
+    {
+      "tag": "hellas_bestiary:pomegranate_logs"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "id": "hellas_bestiary:pomegranate_planks"
+  },
+  "category": "building"
+}

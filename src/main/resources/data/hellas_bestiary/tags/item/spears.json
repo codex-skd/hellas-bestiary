@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "hellas_bestiary:wooden_spear",
+    "hellas_bestiary:flint_spear",
+    "hellas_bestiary:stone_spear",
+    "hellas_bestiary:iron_spear",
+    "hellas_bestiary:golden_spear",
+    "hellas_bestiary:diamond_spear",
+    "hellas_bestiary:netherite_spear",
+    "hellas_bestiary:bident"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "#hellas_bestiary:has_spawn/hostile_non_nether",
+  "spawners": {
+    "type": "hellas_bestiary:mad_cow",
+    "weight": 2,
+    "minCount": 1,
+    "maxCount": 1
+  }
+}

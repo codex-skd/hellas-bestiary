@@ -1,0 +1,8 @@
+{
+  "disabled": false,
+  "description": "quest.hellas_bestiary.kill_hydra",
+  "components": [
+    "quest.hellas_bestiary.kill_hydra.line1",
+    "quest.hellas_bestiary.kill_hydra.line2"
+  ]
+}

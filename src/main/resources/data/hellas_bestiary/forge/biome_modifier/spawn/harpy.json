@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "#hellas_bestiary:has_spawn/harpy",
+  "spawners": {
+    "type": "hellas_bestiary:harpy",
+    "weight": 15,
+    "minCount": 2,
+    "maxCount": 5
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:blaze_powder"
+    },
+    {
+      "item": "hellas_bestiary:ichor"
+    },
+    {
+      "item": "minecraft:glowstone_dust"
+    },
+    {
+      "item": "minecraft:honey_bottle"
+    },
+    {
+      "item": "hellas_bestiary:horn"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "hellas_bestiary:ambrosia"
+  }
+}

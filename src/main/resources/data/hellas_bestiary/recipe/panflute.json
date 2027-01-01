@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###",
+    "~~~",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "hellas_bestiary:reeds"
+    },
+    "~": {
+      "item": "minecraft:string"
+    }
+  },
+  "result": {
+    "id": "hellas_bestiary:panflute"
+  }
+}

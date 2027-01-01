@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "entries": [
+    "hellas_bestiary:dragon_tooth",
+    "hellas_bestiary:pinecone",
+    "hellas_bestiary:web_ball",
+    "hellas_bestiary:bronze_scrap_common",
+    "hellas_bestiary:bronze_scrap_uncommon",
+    "hellas_bestiary:quest_from_chest",
+    "hellas_bestiary:quest_from_centaur"
+  ]
+}

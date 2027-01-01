@@ -1,0 +1,15 @@
+{
+  "name": "hellas_bestiary:ara_camp/start",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "hellas_bestiary:ara_camp/center",
+        "projection": "terrain_matching",
+        "processors": "minecraft:empty"
+      }
+    }
+  ]
+}

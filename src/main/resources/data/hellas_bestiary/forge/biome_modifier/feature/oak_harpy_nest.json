@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "minecraft:forest",
+  "features": "hellas_bestiary:oak_harpy_nest",
+  "step": "vegetal_decoration"
+}

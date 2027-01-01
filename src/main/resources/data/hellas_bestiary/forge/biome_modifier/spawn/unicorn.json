@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "#hellas_bestiary:has_spawn/unicorn",
+  "spawners": {
+    "type": "hellas_bestiary:unicorn",
+    "weight": 15,
+    "minCount": 3,
+    "maxCount": 4
+  }
+}

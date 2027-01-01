@@ -1,0 +1,15 @@
+{
+  "name": "hellas_bestiary:gigante_camp/start",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "hellas_bestiary:gigante_camp/start",
+        "projection": "rigid",
+        "processors": "hellas_bestiary:gigante_camp"
+      }
+    }
+  ]
+}

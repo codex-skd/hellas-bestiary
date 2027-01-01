@@ -1,0 +1,14 @@
+{
+  "parent": "item/generated",
+  "textures": {
+	"layer0": "hellas_bestiary:item/golden_lyre"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "playing": 1
+      },
+      "model": "hellas_bestiary:item/golden_lyre_playing"
+    }
+  ]
+}

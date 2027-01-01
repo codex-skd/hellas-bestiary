@@ -1,0 +1,6 @@
+{
+  "parent": "hellas_bestiary:block/vase",
+  "textures": {
+	  	"texture": "hellas_bestiary:block/blue_terracotta_vase"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "anvil_cost": 1,
+  "description": {
+    "translate": "enchantment.hellas_bestiary.lord_of_the_sea"
+  },
+  "max_cost": {
+    "base": 999,
+    "per_level_above_first": 0
+  },
+  "max_level": 1,
+  "min_cost": {
+    "base": 999,
+    "per_level_above_first": 0
+  },
+  "primary_items": "minecraft:trident",
+  "slots": [
+    "mainhand"
+  ],
+  "supported_items": "minecraft:trident",
+  "weight": 1
+}

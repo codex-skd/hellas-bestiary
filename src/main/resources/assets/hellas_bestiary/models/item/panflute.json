@@ -1,0 +1,14 @@
+{
+  "parent": "item/generated",
+  "textures": {
+	"layer0": "hellas_bestiary:item/panflute"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "playing": 1
+      },
+      "model": "hellas_bestiary:item/panflute_playing"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "disabled": false,
+  "description": "quest.hellas_bestiary.kill_arachne",
+  "components": [
+    "quest.hellas_bestiary.kill_arachne.line1",
+    "quest.hellas_bestiary.kill_arachne.line2"
+  ]
+}

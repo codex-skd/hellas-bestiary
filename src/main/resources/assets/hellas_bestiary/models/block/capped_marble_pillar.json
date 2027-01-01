@@ -1,0 +1,9 @@
+{
+  "parent": "hellas_bestiary:block/capped_pillar",
+  "textures": {
+	  "pillar": "hellas_bestiary:block/marble_pillar",
+	  "side": "hellas_bestiary:block/polished_marble",
+	  "bottom": "hellas_bestiary:block/polished_marble",
+      "top": "hellas_bestiary:block/polished_marble"
+    }
+}

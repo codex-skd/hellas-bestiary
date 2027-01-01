@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#hellas_bestiary:has_structure/birch_tree",
+  "features": "hellas_bestiary:olive_harpy_nest",
+  "step": "vegetal_decoration"
+}

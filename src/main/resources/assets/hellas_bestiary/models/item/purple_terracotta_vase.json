@@ -1,0 +1,21 @@
+{
+  "parent":"forge:item/default",
+  "loader":"forge:separate_transforms",
+  "base": {
+    "parent": "hellas_bestiary:block/purple_terracotta_vase"
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "minecraft:item/generated",
+	  "textures": {
+		"layer0": "hellas_bestiary:item/purple_terracotta_vase"
+	  }
+    },
+    "fixed": {
+      "parent": "minecraft:item/generated",
+	  "textures": {
+		"layer0": "hellas_bestiary:item/purple_terracotta_vase"
+	  }
+    }
+  }
+}

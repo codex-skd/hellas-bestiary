@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "hellas_bestiary:polished_limestone"
+  },
+  "result": {
+    "id": "hellas_bestiary:polished_limestone_stairs",
+    "count": 1
+  }
+}

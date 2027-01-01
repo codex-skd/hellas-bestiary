@@ -1,0 +1,9 @@
+{
+  "disabled": false,
+  "description": "quest.hellas_bestiary.summon_scylla",
+  "components": [
+    "quest.hellas_bestiary.summon_scylla.line1",
+    "quest.hellas_bestiary.summon_scylla.line2",
+    "quest.hellas_bestiary.summon_scylla.line3"
+  ]
+}

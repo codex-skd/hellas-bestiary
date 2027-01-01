@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": {
+    "item": "hellas_bestiary:golden_string"
+  },
+  "result": {
+    "count": 4,
+    "id": "minecraft:gold_nugget"
+  },
+  "experience": 0.8,
+  "cookingtime": 200
+}

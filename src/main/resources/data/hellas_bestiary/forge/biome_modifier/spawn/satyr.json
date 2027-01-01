@@ -1,0 +1,10 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "#hellas_bestiary:has_spawn/forest_creature",
+  "spawners": {
+    "type": "hellas_bestiary:satyr",
+    "weight": 22,
+    "minCount": 2,
+    "maxCount": 5
+  }
+}

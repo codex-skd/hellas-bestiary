@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " /S",
+    "/ S",
+    " /S"
+  ],
+  "key": {
+    "S": {
+      "item": "hellas_bestiary:avernal_hair"
+    },
+    "/": {
+      "tag": "c:rods/wooden"
+    }
+  },
+  "result": {
+    "id": "hellas_bestiary:avernal_bow"
+  }
+}

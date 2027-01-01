@@ -1,0 +1,8 @@
+{
+  "disabled": false,
+  "description": "quest.hellas_bestiary.summon_automaton",
+  "components": [
+    "quest.hellas_bestiary.summon_automaton.line1",
+    "quest.hellas_bestiary.summon_automaton.line2"
+  ]
+}

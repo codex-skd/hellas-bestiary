@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "hellas_bestiary:pomegranate_log",
+    "hellas_bestiary:pomegranate_wood",
+    "hellas_bestiary:stripped_pomegranate_log",
+    "hellas_bestiary:stripped_pomegranate_wood"
+  ]
+}
