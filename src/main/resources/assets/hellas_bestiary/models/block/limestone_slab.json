@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+	  "side": "hellas_bestiary:block/limestone",
+	  "bottom": "hellas_bestiary:block/limestone",
+      "top": "hellas_bestiary:block/limestone",
+      "particle": "hellas_bestiary:block/limestone"
+    }
+}

@@ -1,0 +1,42 @@
+{
+  "type": "hellas_bestiary:olive_salve",
+  "ingredients": [
+    {
+      "item": "hellas_bestiary:olive_oil"
+    },
+    {
+      "item": "minecraft:kelp"
+    },
+    {
+      "item": "minecraft:lily_pad"
+    }
+  ],
+  "result": {
+    "id": "hellas_bestiary:olive_salve"
+  },
+  "use_effect": {
+    "mob_effect": "minecraft:water_breathing",
+    "duration": 250,
+    "weight": 1
+  },
+  "bonus_effects": [
+    {
+      "mob_effect": "minecraft:regeneration",
+      "duration": 250,
+      "weight": 2
+    },
+    {
+      "mob_effect": "hellas_bestiary:slow_swim",
+      "amplifier": 0,
+      "duration": 250,
+      "weight": 1
+    },
+    {
+      "mob_effect": "minecraft:mining_fatigue",
+      "amplifier": 0,
+      "duration": 250,
+      "weight": 1
+    }
+  ],
+  "rolls": 1
+}

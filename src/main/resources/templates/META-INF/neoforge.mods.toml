@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="${loader_version_range}"
+license="${mod_license}"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+logoFile="hellas_bestiary_logo.png"
+authors="${mod_authors}"
+credits="Port of Greek Fantasy by skyjay1 (GPLv3). Radial menu code by gigaherz (BSD)."
+description='''${mod_description}'''
+
+[[dependencies.hellas_bestiary]]
+    modId="neoforge"
+    type="required"
+    versionRange="${neo_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.hellas_bestiary]]
+    modId="minecraft"
+    type="required"
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"

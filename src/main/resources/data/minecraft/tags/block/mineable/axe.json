@@ -1,0 +1,24 @@
+{
+  "replace": false,
+  "values": [
+    "hellas_bestiary:olive_log",
+    "hellas_bestiary:stripped_olive_log",
+    "hellas_bestiary:olive_wood",
+    "hellas_bestiary:stripped_olive_wood",
+    "hellas_bestiary:olive_planks",
+    "hellas_bestiary:olive_slab",
+    "hellas_bestiary:olive_stairs",
+    "hellas_bestiary:olive_door",
+    "hellas_bestiary:olive_trapdoor",
+    "hellas_bestiary:pomegranate_log",
+    "hellas_bestiary:stripped_pomegranate_log",
+    "hellas_bestiary:pomegranate_wood",
+    "hellas_bestiary:stripped_pomegranate_wood",
+    "hellas_bestiary:pomegranate_planks",
+    "hellas_bestiary:pomegranate_slab",
+    "hellas_bestiary:pomegranate_stairs",
+    "hellas_bestiary:pomegranate_door",
+    "hellas_bestiary:pomegranate_trapdoor",
+    "hellas_bestiary:mysterious_box"
+  ]
+}

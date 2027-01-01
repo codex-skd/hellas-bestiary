@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "/O/",
+    "/O/",
+    " / "
+  ],
+  "key": {
+    "/": {
+      "tag": "c:ingots/gold"
+    },
+    "O": {
+      "item": "hellas_bestiary:golden_string"
+    }
+  },
+  "result": {
+    "id": "hellas_bestiary:golden_lyre"
+  }
+}

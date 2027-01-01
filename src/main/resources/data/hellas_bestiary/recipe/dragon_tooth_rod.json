@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "  /",
+    " /S",
+    "/#S"
+  ],
+  "key": {
+    "#": {
+      "item": "hellas_bestiary:dragon_tooth"
+    },
+    "S": {
+      "item": "hellas_bestiary:golden_string"
+    },
+    "/": {
+      "item": "hellas_bestiary:scylla_bone"
+    }
+  },
+  "result": {
+    "id": "hellas_bestiary:dragon_tooth_rod"
+  }
+}

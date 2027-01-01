@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###",
+    "#O#",
+    "###"
+  ],
+  "key": {
+    "O": {
+      "item": "hellas_bestiary:avernal_hair"
+    },
+    "#": {
+      "tag": "c:nuggets/gold"
+    }
+  },
+  "result": {
+    "id": "hellas_bestiary:golden_string"
+  }
+}

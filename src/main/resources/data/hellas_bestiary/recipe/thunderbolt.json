@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###",
+    "IXI",
+    "###"
+  ],
+  "key": {
+    "I": {
+      "item": "hellas_bestiary:ichor"
+    },
+    "#": {
+      "tag": "c:ingots/gold"
+    },
+    "X": {
+      "tag": "c:storage_blocks/iron"
+    }
+  },
+  "result": {
+    "id": "hellas_bestiary:thunderbolt"
+  }
+}

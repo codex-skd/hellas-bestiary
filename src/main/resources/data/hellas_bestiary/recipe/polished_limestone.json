@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SS",
+    "SS"
+  ],
+  "key": {
+    "S": {
+      "item": "hellas_bestiary:limestone"
+    }
+  },
+  "result": {
+    "count": 4,
+    "id": "hellas_bestiary:polished_limestone"
+  },
+  "category": "building"
+}

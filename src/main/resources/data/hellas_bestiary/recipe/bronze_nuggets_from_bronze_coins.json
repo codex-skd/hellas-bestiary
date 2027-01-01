@@ -1,0 +1,13 @@
+{
+  "group": "hellas_bestiary:bronze",
+  "type": "minecraft:smelting",
+  "ingredient": {
+    "item": "hellas_bestiary:bronze_coins"
+  },
+  "result": {
+    "count": 3,
+    "id": "hellas_bestiary:bronze_nugget"
+  },
+  "experience": 0.2,
+  "cookingtime": 200
+}

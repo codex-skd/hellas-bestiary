@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "V#V",
+    "# #",
+    "# #"
+  ],
+  "key": {
+    "#": {
+      "item": "hellas_bestiary:tough_snakeskin"
+    },
+    "V": {
+      "item": "hellas_bestiary:deadly_fang"
+    }
+  },
+  "result": {
+    "id": "hellas_bestiary:snakeskin_leggings",
+    "count": 1
+  }
+}

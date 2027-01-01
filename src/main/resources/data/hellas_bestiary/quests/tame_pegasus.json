@@ -1,0 +1,8 @@
+{
+  "disabled": false,
+  "description": "quest.hellas_bestiary.tame_pegasus",
+  "components": [
+    "quest.hellas_bestiary.tame_pegasus.line1",
+    "quest.hellas_bestiary.tame_pegasus.line2"
+  ]
+}

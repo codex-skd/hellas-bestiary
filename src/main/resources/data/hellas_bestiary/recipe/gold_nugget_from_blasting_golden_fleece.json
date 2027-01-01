@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:blasting",
+  "ingredient": {
+    "item": "hellas_bestiary:golden_fleece"
+  },
+  "result": {
+    "count": 8,
+    "id": "minecraft:gold_nugget"
+  },
+  "experience": 1.0,
+  "cookingtime": 100
+}

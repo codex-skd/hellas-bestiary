@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "III",
+    "IOI",
+    "III"
+  ],
+  "key": {
+    "I": {
+      "tag": "c:nuggets/bronze"
+    },
+    "O": {
+      "tag": "c:music_discs"
+    }
+  },
+  "result": {
+    "id": "hellas_bestiary:discus",
+    "count": 2
+  }
+}

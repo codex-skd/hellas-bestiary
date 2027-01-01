@@ -1,0 +1,18 @@
+{
+  "parent":"neoforge:item/default",
+  "loader":"neoforge:separate_transforms",
+  "base": {
+    "parent": "hellas_bestiary:item/club",
+	"textures": {
+	  "spikes": "minecraft:block/iron_block"
+	}
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "minecraft:item/generated",
+	  "textures": {
+		"layer0": "hellas_bestiary:item/iron_club"
+	  }
+    }
+  }
+}

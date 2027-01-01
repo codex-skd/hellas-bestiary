@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "planks",
+  "ingredients": [
+    {
+      "tag": "hellas_bestiary:olive_logs"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "id": "hellas_bestiary:olive_planks"
+  },
+  "category": "building"
+}

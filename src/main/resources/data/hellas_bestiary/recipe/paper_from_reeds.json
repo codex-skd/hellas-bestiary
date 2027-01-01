@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "hellas_bestiary:reeds"
+    }
+  },
+  "result": {
+    "count": 3,
+    "id": "minecraft:paper"
+  },
+  "category": "misc"
+}

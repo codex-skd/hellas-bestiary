@@ -1,0 +1,21 @@
+{
+  "anvil_cost": 1,
+  "description": {
+    "translate": "enchantment.hellas_bestiary.fireflash"
+  },
+  "max_cost": {
+    "base": 999,
+    "per_level_above_first": 0
+  },
+  "max_level": 1,
+  "min_cost": {
+    "base": 999,
+    "per_level_above_first": 0
+  },
+  "primary_items": "hellas_bestiary:thunderbolt",
+  "slots": [
+    "mainhand"
+  ],
+  "supported_items": "hellas_bestiary:thunderbolt",
+  "weight": 1
+}

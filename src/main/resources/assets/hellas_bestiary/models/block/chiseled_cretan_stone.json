@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "hellas_bestiary:block/chiseled_cretan_stone"
+  }
+}

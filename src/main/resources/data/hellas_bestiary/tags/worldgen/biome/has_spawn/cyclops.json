@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "#c:is_mountain",
+    "#c:is_plateau",
+    "#minecraft:is_hill",
+    "minecraft:snowy_plains",
+    "minecraft:snowy_slopes"
+  ]
+}

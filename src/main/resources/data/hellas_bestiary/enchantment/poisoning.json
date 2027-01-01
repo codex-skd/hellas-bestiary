@@ -1,0 +1,32 @@
+{
+  "anvil_cost": 1,
+  "description": {
+    "translate": "enchantment.hellas_bestiary.poisoning"
+  },
+  "effects": {
+    "minecraft:post_attack": [
+      {
+        "affected": "attacker",
+        "enchanted": "victim",
+        "effect": {
+          "type": "hellas_bestiary:poisoning"
+        }
+      }
+    ]
+  },
+  "max_cost": {
+    "base": 65,
+    "per_level_above_first": 20
+  },
+  "max_level": 3,
+  "min_cost": {
+    "base": 10,
+    "per_level_above_first": 20
+  },
+  "primary_items": "#hellas_bestiary:enchantable/snakeskin_armor",
+  "slots": [
+    "any"
+  ],
+  "supported_items": "#hellas_bestiary:enchantable/snakeskin_armor",
+  "weight": 1
+}

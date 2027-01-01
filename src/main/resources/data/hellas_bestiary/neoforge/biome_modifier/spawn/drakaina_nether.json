@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "#hellas_bestiary:has_spawn/red_drakaina",
+  "spawners": {
+    "type": "hellas_bestiary:drakaina",
+    "weight": 11,
+    "minCount": 1,
+    "maxCount": 2
+  }
+}

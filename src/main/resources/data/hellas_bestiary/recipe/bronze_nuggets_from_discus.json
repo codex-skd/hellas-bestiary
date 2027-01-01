@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": {
+    "item": "hellas_bestiary:discus"
+  },
+  "result": {
+    "id": "hellas_bestiary:bronze_nugget",
+    "count": 6
+  },
+  "experience": 0.2,
+  "cookingtime": 200
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#O#",
+    " # "
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:terracotta"
+    },
+    "O": {
+      "item": "hellas_bestiary:olive_oil"
+    }
+  },
+  "result": {
+    "count": 3,
+    "id": "hellas_bestiary:oil_lamp"
+  }
+}

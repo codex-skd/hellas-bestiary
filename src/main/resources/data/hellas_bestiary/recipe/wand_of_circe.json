@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ODP",
+    " / ",
+    " / "
+  ],
+  "key": {
+    "/": {
+      "tag": "c:rods/wooden"
+    },
+    "P": {
+      "item": "minecraft:porkchop"
+    },
+    "O": {
+      "item": "hellas_bestiary:boar_ear"
+    },
+    "D": {
+      "item": "minecraft:diamond"
+    }
+  },
+  "result": {
+    "id": "hellas_bestiary:wand_of_circe"
+  }
+}

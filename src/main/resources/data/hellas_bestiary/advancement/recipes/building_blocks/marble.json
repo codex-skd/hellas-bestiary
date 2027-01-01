@@ -1,0 +1,36 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_ingredients": {
+      "conditions": {
+        "items": [
+          {
+            "items": "hellas_bestiary:marble"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_ingredients"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "hellas_bestiary:marble_pillar",
+      "hellas_bestiary:marble_pillar_stonecutting",
+      "hellas_bestiary:marble_slab",
+      "hellas_bestiary:marble_slab_stonecutting",
+      "hellas_bestiary:marble_stairs",
+      "hellas_bestiary:marble_stairs_stonecutting",
+      "hellas_bestiary:polished_marble",
+      "hellas_bestiary:polished_marble_slab",
+      "hellas_bestiary:polished_marble_slab_stonecutting",
+      "hellas_bestiary:polished_marble_stairs",
+      "hellas_bestiary:polished_marble_stairs_stonecutting",
+      "hellas_bestiary:polished_marble_stonecutting"
+    ]
+  }
+}

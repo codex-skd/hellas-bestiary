@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#hellas_bestiary:has_structure/birch_tree",
+  "features": "hellas_bestiary:birch_harpy_nest",
+  "step": "vegetal_decoration"
+}

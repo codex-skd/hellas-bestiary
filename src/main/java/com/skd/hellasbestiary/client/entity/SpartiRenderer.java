@@ -1,0 +1,46 @@
+package com.skd.hellasbestiary.client.entity;
+
+import com.mojang.blaze3d.vertex.PoseStack;
+import com.skd.hellasbestiary.HellasBestiary;
+import com.skd.hellasbestiary.client.entity.layer.SpartiClothingLayer;
+import com.skd.hellasbestiary.entity.Sparti;
+import net.minecraft.client.model.SkeletonModel;
+import net.minecraft.client.model.geom.ModelLayerLocation;
+import net.minecraft.client.model.geom.ModelLayers;
+import net.minecraft.client.renderer.entity.EntityRendererProvider;
+import net.minecraft.client.renderer.entity.HumanoidMobRenderer;
+import net.minecraft.client.renderer.entity.layers.HumanoidArmorLayer;
+import net.minecraft.resources.ResourceLocation;
+
+public class SpartiRenderer<T extends Sparti> extends HumanoidMobRenderer<T, SkeletonModel<T>> {
+    private static final ResourceLocation TEXTURE = ResourceLocation.fromNamespaceAndPath(HellasBestiary.MOD_ID, "textures/entity/sparti/sparti.png");
+
+    public SpartiRenderer(EntityRendererProvider.Context context) {
+        this(context, ModelLayers.SKELETON, ModelLayers.SKELETON_INNER_ARMOR, ModelLayers.SKELETON_OUTER_ARMOR);
+    }
+
+    public SpartiRenderer(EntityRendererProvider.Context context, ModelLayerLocation model, ModelLayerLocation innerArmor, ModelLayerLocation outerArmor) {
+        super(context, new SkeletonModel<>(context.bakeLayer(model)), 0.5F);
+        this.addLayer(new HumanoidArmorLayer<>(this, new SkeletonModel<>(context.bakeLayer(innerArmor)), new SkeletonModel<>(context.bakeLayer(outerArmor)), context.getModelManager()));
+        this.addLayer(new SpartiClothingLayer<>(this, context.getModelSet()));
+    }
+
+    @Override
+    protected void scale(final T entity, PoseStack poseStack, float partialTick) {
+        if (entity.isSpawning()) {
+            final float height = 1.99F;
+            final float translateY = height * entity.getSpawnPercent() - height;
+            poseStack.translate(0.0F, -translateY, 0.0F);
+        }
+    }
+
+    @Override
+    public ResourceLocation getTextureLocation(T entity) {
+        return TEXTURE;
+    }
+
+    @Override
+    protected boolean isShaking(T entity) {
+        return entity.isSpawning();
+    }
+}

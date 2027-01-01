@@ -1,0 +1,15 @@
+{
+  "parent":"neoforge:item/default",
+  "loader":"neoforge:separate_transforms",
+  "base": {
+    "parent": "hellas_bestiary:item/unicorn_horn_held"
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "minecraft:item/generated",
+	  "textures": {
+		"layer0": "hellas_bestiary:item/unicorn_horn"
+	  }
+    }
+  }
+}

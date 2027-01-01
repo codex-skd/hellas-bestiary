@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "hellas_bestiary:snakeskin_helmet",
+    "hellas_bestiary:snakeskin_chestplate",
+    "hellas_bestiary:snakeskin_leggings",
+    "hellas_bestiary:snakeskin_boots"
+  ]
+}

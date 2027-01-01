@@ -1,0 +1,35 @@
+{
+  "parent":"neoforge:item/default",
+  "loader":"neoforge:separate_transforms",
+  "base": {
+    "parent": "hellas_bestiary:item/spear_in_hand",
+    "textures": {
+      "spear": "hellas_bestiary:item/golden_spear"
+    }
+  },
+  "perspectives": {
+    "gui": {
+      "parent": "minecraft:item/generated",
+	  "textures": {
+		"layer0": "hellas_bestiary:item/golden_spear"
+	  }
+    },
+    "ground": {
+      "parent": "minecraft:item/generated",
+	  "textures": {
+		"layer0": "hellas_bestiary:item/golden_spear"
+	  }
+    }
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "minecraft:throwing": 1
+      },
+      "model": "hellas_bestiary:item/spear_throwing",
+      "textures": {
+        "spear": "hellas_bestiary:item/golden_spear"
+      }
+    }
+  ]
+}

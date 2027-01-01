@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "#c:is_tree/coniferous",
+    "#c:is_mountain/peak"
+  ]
+}
